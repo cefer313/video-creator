@@ -1,0 +1,47 @@
+# Yalnız AI kadrları üstündə görünən altyazılar (orijinal altyazı kadrın altında qalır)
+# başlanğıc  son  mətn
+14.72 15.90 Bəs yaxşı,
+15.90 16.76 ən çox
+16.76 17.44 and içdiyi
+17.44 18.16 surə
+18.16 19.30 hansı surədir?
+25.04 25.92 And olsun
+25.92 26.78 günəşə,
+26.78 28.00 onun şüasına,
+28.00 28.90 and olsun
+28.90 30.06 çıxmaqda olan
+30.06 30.76 aya
+30.76 32.62 və sair...
+45.56 46.78 Yəni,
+46.78 47.78 özünü
+47.78 49.26 təzkiyə eləyən,
+49.26 49.92 özünü
+49.92 50.98 təmizləyən,
+50.98 51.94 paklaşdıran
+51.94 53.06 nicat tapdı.
+80.33 81.36 nəzarət edir.
+81.36 82.10 O bağı
+82.10 82.66 suluyur,
+82.66 83.40 bəsləyir və sair.
+83.40 84.66 Və bu
+84.66 85.26 suladığı
+85.26 86.20 müddətdən sonra,
+89.34 91.04 onlarla yanaşı
+91.04 92.22 otlar,
+92.22 92.96 ələflər,
+92.96 93.60 tikanlar
+93.60 94.62 və sair çıxır.
+94.72 95.48 Bağbanın
+95.48 96.24 vəzifəsi
+96.24 97.16 onları
+97.16 98.44 tez bir zamanda
+98.44 98.90 aradan
+98.90 99.95 qaldırmaqdır.
+100.14 100.44 Bax,
+100.44 101.58 bizim qəlbimiz də,
+101.58 102.18 ruhumuz da
+102.18 103.54 həmin o bağ kimidir.
+103.54 104.48 Biz isə
+104.48 105.95 həmin o bağbanıq.
+109.80 110.88 o ot-ələfləri
+110.88 111.90 çıxarmalıyıq ki,
