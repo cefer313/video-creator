@@ -1,0 +1,319 @@
+{
+ "requests": [
+  {
+   "index": 1,
+   "params": {
+    "model": "gpt_image_2_6",
+    "quality": "high",
+    "aspect_ratio": "9:16",
+    "prompt": "Photorealistic live-action cinematic film still, vertical 9:16 frame, natural performances, soft cinematic lighting, muted warm color grade, shallow depth of field, realistic skin, correct hands with five fingers. No text, no captions, no logos, no watermark. a modest warm Azerbaijani living room in the evening: young men sitting on floor cushions around a low wooden table with a red patterned carpet, pear-shaped armudu tea glasses, a teapot, a plate of sweets, warm lamp light. Wide shot of five young men sitting together, relaxed and smiling. ALI sits in the middle, calm and warm, holding a tea glass. RASHAD sits beside him, leaning forward, about to tell a story. FRIEND sits across. ALI = the young man in the navy blue t-shirt in the reference (same face and hair). RASHAD = the athletic young man in the dark green zip hoodie in the reference (same face, small scar on left eyebrow). FRIEND = the young man with curly black hair, black beard, round glasses and beige sweater in the reference.",
+    "medias": [
+     {
+      "value": "612d000e-067a-4fca-8cf7-c13cdfd7b8fd",
+      "role": "image_references"
+     },
+     {
+      "value": "eb5defaa-0d63-4877-aba6-f534d2afb3d8",
+      "role": "image_references"
+     },
+     {
+      "value": "a6ffe761-d1d6-4c4e-adb8-0fed995cd6f4",
+      "role": "image_references"
+     }
+    ]
+   }
+  },
+  {
+   "index": 2,
+   "params": {
+    "model": "gpt_image_2_6",
+    "quality": "high",
+    "aspect_ratio": "9:16",
+    "prompt": "Photorealistic live-action cinematic film still, vertical 9:16 frame, natural performances, soft cinematic lighting, muted warm color grade, shallow depth of field, realistic skin, correct hands with five fingers. No text, no captions, no logos, no watermark. a modest warm Azerbaijani living room in the evening: young men sitting on floor cushions around a low wooden table with a red patterned carpet, pear-shaped armudu tea glasses, a teapot, a plate of sweets, warm lamp light. Medium close-up of RASHAD sitting on a cushion, speaking animatedly with a slight smile, one hand gesturing as if telling a story about a wrestling match; ALI is softly out of focus at the edge of the frame. ALI = the young man in the navy blue t-shirt in the reference (same face and hair). RASHAD = the athletic young man in the dark green zip hoodie in the reference (same face, small scar on left eyebrow). FRIEND = the young man with curly black hair, black beard, round glasses and beige sweater in the reference.",
+    "medias": [
+     {
+      "value": "612d000e-067a-4fca-8cf7-c13cdfd7b8fd",
+      "role": "image_references"
+     },
+     {
+      "value": "eb5defaa-0d63-4877-aba6-f534d2afb3d8",
+      "role": "image_references"
+     }
+    ]
+   }
+  },
+  {
+   "index": 3,
+   "params": {
+    "model": "gpt_image_2_6",
+    "quality": "high",
+    "aspect_ratio": "9:16",
+    "prompt": "Photorealistic live-action cinematic film still, vertical 9:16 frame, natural performances, soft cinematic lighting, muted warm color grade, shallow depth of field, realistic skin, correct hands with five fingers. No text, no captions, no logos, no watermark. a modest warm Azerbaijani living room in the evening: young men sitting on floor cushions around a low wooden table with a red patterned carpet, pear-shaped armudu tea glasses, a teapot, a plate of sweets, warm lamp light. Medium shot: ALI gently places his hand on RASHAD's shoulder with a warm, humble smile, and with his other hand pours tea from the teapot into RASHAD's glass, kindly changing the subject. RASHAD stops mid-sentence, smiling. Friendly, not controlling. ALI = the young man in the navy blue t-shirt in the reference (same face and hair). RASHAD = the athletic young man in the dark green zip hoodie in the reference (same face, small scar on left eyebrow). FRIEND = the young man with curly black hair, black beard, round glasses and beige sweater in the reference.",
+    "medias": [
+     {
+      "value": "612d000e-067a-4fca-8cf7-c13cdfd7b8fd",
+      "role": "image_references"
+     },
+     {
+      "value": "eb5defaa-0d63-4877-aba6-f534d2afb3d8",
+      "role": "image_references"
+     }
+    ]
+   }
+  },
+  {
+   "index": 4,
+   "params": {
+    "model": "gpt_image_2_6",
+    "quality": "high",
+    "aspect_ratio": "9:16",
+    "prompt": "Photorealistic live-action cinematic film still, vertical 9:16 frame, natural performances, soft cinematic lighting, muted warm color grade, shallow depth of field, realistic skin, correct hands with five fingers. No text, no captions, no logos, no watermark. a modest warm Azerbaijani living room in the evening: young men sitting on floor cushions around a low wooden table with a red patterned carpet, pear-shaped armudu tea glasses, a teapot, a plate of sweets, warm lamp light. Medium two-shot: RASHAD starts to speak again, ALI smiles shyly, looks down modestly and raises one open palm softly as a kind 'not now, brother' gesture; other friends in the background laugh warmly. ALI = the young man in the navy blue t-shirt in the reference (same face and hair). RASHAD = the athletic young man in the dark green zip hoodie in the reference (same face, small scar on left eyebrow). FRIEND = the young man with curly black hair, black beard, round glasses and beige sweater in the reference.",
+    "medias": [
+     {
+      "value": "612d000e-067a-4fca-8cf7-c13cdfd7b8fd",
+      "role": "image_references"
+     },
+     {
+      "value": "eb5defaa-0d63-4877-aba6-f534d2afb3d8",
+      "role": "image_references"
+     }
+    ]
+   }
+  },
+  {
+   "index": 5,
+   "params": {
+    "model": "gpt_image_2_6",
+    "quality": "high",
+    "aspect_ratio": "9:16",
+    "prompt": "Photorealistic live-action cinematic film still, vertical 9:16 frame, natural performances, soft cinematic lighting, muted warm color grade, shallow depth of field, realistic skin, correct hands with five fingers. No text, no captions, no logos, no watermark. Next day, daytime, a quiet city park with autumn trees and a wooden bench. FRIEND and RASHAD shake hands warmly and sit down on the bench together, two paper cups of tea on the bench. Wide-medium shot. ALI = the young man in the navy blue t-shirt in the reference (same face and hair). RASHAD = the athletic young man in the dark green zip hoodie in the reference (same face, small scar on left eyebrow). FRIEND = the young man with curly black hair, black beard, round glasses and beige sweater in the reference.",
+    "medias": [
+     {
+      "value": "eb5defaa-0d63-4877-aba6-f534d2afb3d8",
+      "role": "image_references"
+     },
+     {
+      "value": "a6ffe761-d1d6-4c4e-adb8-0fed995cd6f4",
+      "role": "image_references"
+     }
+    ]
+   }
+  },
+  {
+   "index": 6,
+   "params": {
+    "model": "gpt_image_2_6",
+    "quality": "high",
+    "aspect_ratio": "9:16",
+    "prompt": "Photorealistic live-action cinematic film still, vertical 9:16 frame, natural performances, soft cinematic lighting, muted warm color grade, shallow depth of field, realistic skin, correct hands with five fingers. No text, no captions, no logos, no watermark. Daytime quiet city park, autumn trees softly blurred. Close-up of RASHAD sitting on a bench, looking down thoughtfully, pausing, about to take a deep breath before telling a story; FRIEND out of focus beside him. ALI = the young man in the navy blue t-shirt in the reference (same face and hair). RASHAD = the athletic young man in the dark green zip hoodie in the reference (same face, small scar on left eyebrow). FRIEND = the young man with curly black hair, black beard, round glasses and beige sweater in the reference.",
+    "medias": [
+     {
+      "value": "eb5defaa-0d63-4877-aba6-f534d2afb3d8",
+      "role": "image_references"
+     },
+     {
+      "value": "a6ffe761-d1d6-4c4e-adb8-0fed995cd6f4",
+      "role": "image_references"
+     }
+    ]
+   }
+  },
+  {
+   "index": 7,
+   "params": {
+    "model": "gpt_image_2_6",
+    "quality": "high",
+    "aspect_ratio": "9:16",
+    "prompt": "Photorealistic live-action cinematic film still, vertical 9:16 frame, natural performances, soft cinematic lighting, muted warm color grade, shallow depth of field, realistic skin, correct hands with five fingers. No text, no captions, no logos, no watermark. Flashback look: slightly warmer, softer and more desaturated, gentle bloom. Indoor sports hall of a modest club wrestling tournament: a red-and-blue round wrestling mat, a few rows of spectators in plain clothes, a referee in a white shirt with red and blue cuffs. ALI wears a plain blue wrestling singlet, RASHAD wears a plain red wrestling singlet with a black knee support sleeve on his right knee. Both wear wrestling shoes. Wide establishing shot of the hall from the spectators' side; on the far wall a small simple board shows '74 kg' and 'SEMI-FINAL'. ALI and RASHAD step onto the mat from opposite sides, the referee in the middle. ALI = the young man in the navy blue t-shirt in the reference (same face and hair). RASHAD = the athletic young man in the dark green zip hoodie in the reference (same face, small scar on left eyebrow). FRIEND = the young man with curly black hair, black beard, round glasses and beige sweater in the reference.",
+    "medias": [
+     {
+      "value": "612d000e-067a-4fca-8cf7-c13cdfd7b8fd",
+      "role": "image_references"
+     },
+     {
+      "value": "eb5defaa-0d63-4877-aba6-f534d2afb3d8",
+      "role": "image_references"
+     }
+    ]
+   }
+  },
+  {
+   "index": 8,
+   "params": {
+    "model": "gpt_image_2_6",
+    "quality": "high",
+    "aspect_ratio": "9:16",
+    "prompt": "Photorealistic live-action cinematic film still, vertical 9:16 frame, natural performances, soft cinematic lighting, muted warm color grade, shallow depth of field, realistic skin, correct hands with five fingers. No text, no captions, no logos, no watermark. Flashback look: slightly warmer, softer and more desaturated, gentle bloom. Indoor sports hall of a modest club wrestling tournament: a red-and-blue round wrestling mat, a few rows of spectators in plain clothes, a referee in a white shirt with red and blue cuffs. ALI wears a plain blue wrestling singlet, RASHAD wears a plain red wrestling singlet with a black knee support sleeve on his right knee. Both wear wrestling shoes. Close medium shot at the center of the mat before the match: RASHAD leans toward ALI and quietly says something with a worried, humble face, glancing down at his right knee in the black support sleeve. ALI listens attentively. ALI = the young man in the navy blue t-shirt in the reference (same face and hair). RASHAD = the athletic young man in the dark green zip hoodie in the reference (same face, small scar on left eyebrow). FRIEND = the young man with curly black hair, black beard, round glasses and beige sweater in the reference.",
+    "medias": [
+     {
+      "value": "612d000e-067a-4fca-8cf7-c13cdfd7b8fd",
+      "role": "image_references"
+     },
+     {
+      "value": "eb5defaa-0d63-4877-aba6-f534d2afb3d8",
+      "role": "image_references"
+     }
+    ]
+   }
+  },
+  {
+   "index": 9,
+   "params": {
+    "model": "gpt_image_2_6",
+    "quality": "high",
+    "aspect_ratio": "9:16",
+    "prompt": "Photorealistic live-action cinematic film still, vertical 9:16 frame, natural performances, soft cinematic lighting, muted warm color grade, shallow depth of field, realistic skin, correct hands with five fingers. No text, no captions, no logos, no watermark. Flashback look: slightly warmer, softer and more desaturated, gentle bloom. Indoor sports hall of a modest club wrestling tournament: a red-and-blue round wrestling mat, a few rows of spectators in plain clothes, a referee in a white shirt with red and blue cuffs. ALI wears a plain blue wrestling singlet, RASHAD wears a plain red wrestling singlet with a black knee support sleeve on his right knee. Both wear wrestling shoes. Close-up of ALI on the mat in his blue singlet, smiling kindly and nodding gently, as if saying 'of course, brother'. RASHAD's shoulder in the foreground out of focus. ALI = the young man in the navy blue t-shirt in the reference (same face and hair). RASHAD = the athletic young man in the dark green zip hoodie in the reference (same face, small scar on left eyebrow). FRIEND = the young man with curly black hair, black beard, round glasses and beige sweater in the reference.",
+    "medias": [
+     {
+      "value": "612d000e-067a-4fca-8cf7-c13cdfd7b8fd",
+      "role": "image_references"
+     },
+     {
+      "value": "eb5defaa-0d63-4877-aba6-f534d2afb3d8",
+      "role": "image_references"
+     }
+    ]
+   }
+  },
+  {
+   "index": 10,
+   "params": {
+    "model": "gpt_image_2_6",
+    "quality": "high",
+    "aspect_ratio": "9:16",
+    "prompt": "Photorealistic live-action cinematic film still, vertical 9:16 frame, natural performances, soft cinematic lighting, muted warm color grade, shallow depth of field, realistic skin, correct hands with five fingers. No text, no captions, no logos, no watermark. Flashback look: slightly warmer, softer and more desaturated, gentle bloom. Indoor sports hall of a modest club wrestling tournament: a red-and-blue round wrestling mat, a few rows of spectators in plain clothes, a referee in a white shirt with red and blue cuffs. ALI wears a plain blue wrestling singlet, RASHAD wears a plain red wrestling singlet with a black knee support sleeve on his right knee. Both wear wrestling shoes. Medium shot: the match has begun; ALI and RASHAD in a standing upper-body tie-up, hands on each other's neck and shoulders, foreheads close, careful controlled wrestling, referee watching. ALI = the young man in the navy blue t-shirt in the reference (same face and hair). RASHAD = the athletic young man in the dark green zip hoodie in the reference (same face, small scar on left eyebrow). FRIEND = the young man with curly black hair, black beard, round glasses and beige sweater in the reference.",
+    "medias": [
+     {
+      "value": "612d000e-067a-4fca-8cf7-c13cdfd7b8fd",
+      "role": "image_references"
+     },
+     {
+      "value": "eb5defaa-0d63-4877-aba6-f534d2afb3d8",
+      "role": "image_references"
+     }
+    ]
+   }
+  },
+  {
+   "index": 11,
+   "params": {
+    "model": "gpt_image_2_6",
+    "quality": "high",
+    "aspect_ratio": "9:16",
+    "prompt": "Photorealistic live-action cinematic film still, vertical 9:16 frame, natural performances, soft cinematic lighting, muted warm color grade, shallow depth of field, realistic skin, correct hands with five fingers. No text, no captions, no logos, no watermark. Flashback look: slightly warmer, softer and more desaturated, gentle bloom. Indoor sports hall of a modest club wrestling tournament: a red-and-blue round wrestling mat, a few rows of spectators in plain clothes, a referee in a white shirt with red and blue cuffs. ALI wears a plain blue wrestling singlet, RASHAD wears a plain red wrestling singlet with a black knee support sleeve on his right knee. Both wear wrestling shoes. Low angle close shot on the wrestlers' legs and hands: ALI's hands stay high on RASHAD's shoulders and arms, never reaching for the legs; RASHAD's right knee in a black support sleeve is untouched. ALI clearly holds back. ALI = the young man in the navy blue t-shirt in the reference (same face and hair). RASHAD = the athletic young man in the dark green zip hoodie in the reference (same face, small scar on left eyebrow). FRIEND = the young man with curly black hair, black beard, round glasses and beige sweater in the reference.",
+    "medias": [
+     {
+      "value": "612d000e-067a-4fca-8cf7-c13cdfd7b8fd",
+      "role": "image_references"
+     },
+     {
+      "value": "eb5defaa-0d63-4877-aba6-f534d2afb3d8",
+      "role": "image_references"
+     }
+    ]
+   }
+  },
+  {
+   "index": 12,
+   "params": {
+    "model": "gpt_image_2_6",
+    "quality": "high",
+    "aspect_ratio": "9:16",
+    "prompt": "Photorealistic live-action cinematic film still, vertical 9:16 frame, natural performances, soft cinematic lighting, muted warm color grade, shallow depth of field, realistic skin, correct hands with five fingers. No text, no captions, no logos, no watermark. Flashback look: slightly warmer, softer and more desaturated, gentle bloom. Indoor sports hall of a modest club wrestling tournament: a red-and-blue round wrestling mat, a few rows of spectators in plain clothes, a referee in a white shirt with red and blue cuffs. ALI wears a plain blue wrestling singlet, RASHAD wears a plain red wrestling singlet with a black knee support sleeve on his right knee. Both wear wrestling shoes. Medium shot: RASHAD turns ALI and ALI lands gently on his back on the mat, RASHAD on top holding him, the referee kneeling and looking closely. Safe, soft, non-violent. ALI = the young man in the navy blue t-shirt in the reference (same face and hair). RASHAD = the athletic young man in the dark green zip hoodie in the reference (same face, small scar on left eyebrow). FRIEND = the young man with curly black hair, black beard, round glasses and beige sweater in the reference.",
+    "medias": [
+     {
+      "value": "612d000e-067a-4fca-8cf7-c13cdfd7b8fd",
+      "role": "image_references"
+     },
+     {
+      "value": "eb5defaa-0d63-4877-aba6-f534d2afb3d8",
+      "role": "image_references"
+     }
+    ]
+   }
+  },
+  {
+   "index": 13,
+   "params": {
+    "model": "gpt_image_2_6",
+    "quality": "high",
+    "aspect_ratio": "9:16",
+    "prompt": "Photorealistic live-action cinematic film still, vertical 9:16 frame, natural performances, soft cinematic lighting, muted warm color grade, shallow depth of field, realistic skin, correct hands with five fingers. No text, no captions, no logos, no watermark. Flashback look: slightly warmer, softer and more desaturated, gentle bloom. Indoor sports hall of a modest club wrestling tournament: a red-and-blue round wrestling mat, a few rows of spectators in plain clothes, a referee in a white shirt with red and blue cuffs. ALI wears a plain blue wrestling singlet, RASHAD wears a plain red wrestling singlet with a black knee support sleeve on his right knee. Both wear wrestling shoes. After the match: ALI stands up from the mat smiling without any bitterness and warmly pats RASHAD on the shoulder; RASHAD looks at him, moved and a little ashamed. Referee in the background. ALI = the young man in the navy blue t-shirt in the reference (same face and hair). RASHAD = the athletic young man in the dark green zip hoodie in the reference (same face, small scar on left eyebrow). FRIEND = the young man with curly black hair, black beard, round glasses and beige sweater in the reference.",
+    "medias": [
+     {
+      "value": "612d000e-067a-4fca-8cf7-c13cdfd7b8fd",
+      "role": "image_references"
+     },
+     {
+      "value": "eb5defaa-0d63-4877-aba6-f534d2afb3d8",
+      "role": "image_references"
+     }
+    ]
+   }
+  },
+  {
+   "index": 14,
+   "params": {
+    "model": "gpt_image_2_6",
+    "quality": "high",
+    "aspect_ratio": "9:16",
+    "prompt": "Photorealistic live-action cinematic film still, vertical 9:16 frame, natural performances, soft cinematic lighting, muted warm color grade, shallow depth of field, realistic skin, correct hands with five fingers. No text, no captions, no logos, no watermark. Back to the present, daytime city park bench. Close-up of RASHAD, his eyes wet with emotion, looking down with humility; FRIEND beside him listens in silence, moved. ALI = the young man in the navy blue t-shirt in the reference (same face and hair). RASHAD = the athletic young man in the dark green zip hoodie in the reference (same face, small scar on left eyebrow). FRIEND = the young man with curly black hair, black beard, round glasses and beige sweater in the reference.",
+    "medias": [
+     {
+      "value": "eb5defaa-0d63-4877-aba6-f534d2afb3d8",
+      "role": "image_references"
+     },
+     {
+      "value": "a6ffe761-d1d6-4c4e-adb8-0fed995cd6f4",
+      "role": "image_references"
+     }
+    ]
+   }
+  },
+  {
+   "index": 15,
+   "params": {
+    "model": "gpt_image_2_6",
+    "quality": "high",
+    "aspect_ratio": "9:16",
+    "prompt": "Photorealistic live-action cinematic film still, vertical 9:16 frame, natural performances, soft cinematic lighting, muted warm color grade, shallow depth of field, realistic skin, correct hands with five fingers. No text, no captions, no logos, no watermark. Evening, an old residential courtyard staircase with warm street light. ALI kindly carries two heavy shopping bags up the stairs for an elderly man with a cane walking beside him, both smiling. ALI = the young man in the navy blue t-shirt in the reference (same face and hair). RASHAD = the athletic young man in the dark green zip hoodie in the reference (same face, small scar on left eyebrow). FRIEND = the young man with curly black hair, black beard, round glasses and beige sweater in the reference.",
+    "medias": [
+     {
+      "value": "612d000e-067a-4fca-8cf7-c13cdfd7b8fd",
+      "role": "image_references"
+     }
+    ]
+   }
+  },
+  {
+   "index": 16,
+   "params": {
+    "model": "gpt_image_2_6",
+    "quality": "high",
+    "aspect_ratio": "9:16",
+    "prompt": "Photorealistic live-action cinematic film still, vertical 9:16 frame, natural performances, soft cinematic lighting, muted warm color grade, shallow depth of field, realistic skin, correct hands with five fingers. No text, no captions, no logos, no watermark. Evening, a quiet neighborhood street. ALI crouches down beside a sad little boy sitting on a curb, gently puts a hand on his shoulder and gives him a warm piece of bread, comforting him; the boy begins to smile. ALI = the young man in the navy blue t-shirt in the reference (same face and hair). RASHAD = the athletic young man in the dark green zip hoodie in the reference (same face, small scar on left eyebrow). FRIEND = the young man with curly black hair, black beard, round glasses and beige sweater in the reference.",
+    "medias": [
+     {
+      "value": "612d000e-067a-4fca-8cf7-c13cdfd7b8fd",
+      "role": "image_references"
+     }
+    ]
+   }
+  },
+  {
+   "index": 17,
+   "params": {
+    "model": "gpt_image_2_6",
+    "quality": "high",
+    "aspect_ratio": "9:16",
+    "prompt": "Photorealistic live-action cinematic film still, vertical 9:16 frame, natural performances, soft cinematic lighting, muted warm color grade, shallow depth of field, realistic skin, correct hands with five fingers. No text, no captions, no logos, no watermark. Dusk, a narrow quiet street after leaving the gathering, warm windows glowing behind. ALI seen from behind at a medium distance, walking calmly away down the street alone, soft golden-blue twilight. ALI = the young man in the navy blue t-shirt in the reference (same face and hair). RASHAD = the athletic young man in the dark green zip hoodie in the reference (same face, small scar on left eyebrow). FRIEND = the young man with curly black hair, black beard, round glasses and beige sweater in the reference.",
+    "medias": [
+     {
+      "value": "612d000e-067a-4fca-8cf7-c13cdfd7b8fd",
+      "role": "image_references"
+     }
+    ]
+   }
+  }
+ ]
+}
